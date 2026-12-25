@@ -1,0 +1,52 @@
+{
+  "id": "cameroon-agriculture-mapping",
+  "type": "academic",
+  "title": {
+    "fr": "Cartographie de la production agricole au Cameroun",
+    "en": "Mapping agricultural production in Cameroon"
+  },
+  "summary": {
+    "fr": "Cartographie avec R de la production agricole des régions du Cameroun.",
+    "en": "Mapping agricultural production across the regions of Cameroon with R."
+  },
+  "description": {
+    "fr": [
+      "Comment la production agricole se répartit-elle entre les régions du Cameroun, et quel lien avec le climat ? Ce travail de statistique exploratoire spatiale associe des données de population, de climat et de production agricole à des cartes construites avec R.",
+      "Le mil, le sorgho, le riz et le coton viennent surtout du Grand Nord ; la banane, le cacao et le manioc sont plus présents au sud ; le maïs est cultivé partout. Les données sont des estimations administratives sur dix régions : elles décrivent la répartition des cultures sans mesurer avec précision l'effet du climat."
+    ],
+    "en": [
+      "How is agricultural production spread across the regions of Cameroon, and how does it relate to climate? This exploratory spatial statistics study combines population, climate and crop production data with maps built in R.",
+      "Millet, sorghum, rice and cotton come mainly from the far northern half of the country; bananas, cocoa and cassava are more common in the south; maize is grown everywhere. The data are administrative estimates for ten regions: they describe where crops are grown without measuring the effect of climate precisely."
+    ]
+  },
+  "methods": [
+    "Thematic cartography",
+    "Exploratory spatial statistics"
+  ],
+  "tools": [
+    "R",
+    "LaTeX"
+  ],
+  "date": "2026",
+  "authors": [
+    "YOUMBI BILLONG Joël"
+  ],
+  "role": {
+    "fr": "Projet académique individuel.",
+    "en": "Individual academic project."
+  },
+  "languages": {
+    "report": [
+      "fr"
+    ],
+    "app": []
+  },
+  "links": {
+    "repo": "https://github.com/youms77/cameroon-agriculture-mapping",
+    "demo": null,
+    "report_fr": "https://github.com/youms77/cameroon-agriculture-mapping/blob/main/Rapport_FR.pdf",
+    "report_en": null
+  },
+  "cover": null,
+  "status": "finished"
+}
