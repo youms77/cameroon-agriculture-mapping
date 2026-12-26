@@ -6,39 +6,29 @@
     "en": "Mapping agricultural production in Cameroon"
   },
   "summary": {
-    "fr": "Cartographie avec R de la production agricole des régions du Cameroun.",
+    "fr": "Le mil, le sorgho, le riz et le coton se concentrent dans le Grand Nord ; la banane, le cacao et le manioc, dans le sud du pays.",
     "en": "Mapping agricultural production across the regions of Cameroon with R."
   },
   "description": {
     "fr": [
-      "Comment la production agricole se répartit-elle entre les régions du Cameroun, et quel lien avec le climat ? Ce travail de statistique exploratoire spatiale associe des données de population, de climat et de production agricole à des cartes construites avec R.",
-      "Le mil, le sorgho, le riz et le coton viennent surtout du Grand Nord ; la banane, le cacao et le manioc sont plus présents au sud ; le maïs est cultivé partout. Les données sont des estimations administratives sur dix régions : elles décrivent la répartition des cultures sans mesurer avec précision l'effet du climat."
+      "Ce travail de statistique exploratoire spatiale décrit la répartition des principales cultures entre les dix régions du Cameroun. Il associe des données de population, de climat et de production agricole à des cartes réalisées avec R.",
+      "Le mil, le sorgho, le riz et le coton sont produits principalement dans le Grand Nord, tandis que la banane, le cacao et le manioc dominent dans le sud. Le maïs est cultivé dans toutes les régions. Certaines cultures suivent les conditions climatiques : la production d'huile de palme est la plus forte dans les régions les plus arrosées. Les données, des estimations administratives limitées à dix régions, ne permettent pas de mesurer avec précision l'effet du climat."
     ],
     "en": [
       "How is agricultural production spread across the regions of Cameroon, and how does it relate to climate? This exploratory spatial statistics study combines population, climate and crop production data with maps built in R.",
       "Millet, sorghum, rice and cotton come mainly from the far northern half of the country; bananas, cocoa and cassava are more common in the south; maize is grown everywhere. The data are administrative estimates for ten regions: they describe where crops are grown without measuring the effect of climate precisely."
     ]
   },
-  "methods": [
-    "Thematic cartography",
-    "Exploratory spatial statistics"
-  ],
-  "tools": [
-    "R",
-    "LaTeX"
-  ],
+  "methods": ["Thematic cartography", "Exploratory spatial statistics"],
+  "tools": ["R", "LaTeX"],
   "date": "2026",
-  "authors": [
-    "YOUMBI BILLONG Joël"
-  ],
+  "authors": ["YOUMBI BILLONG Joël"],
   "role": {
     "fr": "Projet académique individuel.",
     "en": "Individual academic project."
   },
   "languages": {
-    "report": [
-      "fr"
-    ],
+    "report": ["fr"],
     "app": []
   },
   "links": {

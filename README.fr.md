@@ -2,12 +2,16 @@
 
 # Cartographie de la production agricole au Cameroun
 
-Comment la production agricole se répartit-elle entre les régions du Cameroun, et quel lien avec le climat ? Ce travail de statistique exploratoire spatiale associe des données de population, de climat et de production agricole à des cartes construites avec R.
+## Résumé
 
-Le mil, le sorgho, le riz et le coton viennent surtout du Grand Nord ; la banane, le cacao et le manioc sont plus présents au sud ; le maïs est cultivé partout. Les données sont des estimations administratives sur dix régions : elles décrivent la répartition des cultures sans mesurer avec précision l'effet du climat.
+Ce travail de statistique exploratoire spatiale décrit la répartition des principales cultures entre les dix régions du Cameroun. Il associe des données de population, de climat et de production agricole à des cartes réalisées avec R.
+
+Le mil, le sorgho, le riz et le coton sont produits principalement dans le Grand Nord, tandis que la banane, le cacao et le manioc dominent dans le sud. Le maïs est cultivé dans toutes les régions. Certaines cultures suivent les conditions climatiques : la production d'huile de palme est la plus forte dans les régions les plus arrosées. Les données, des estimations administratives limitées à dix régions, ne permettent pas de mesurer avec précision l'effet du climat.
 
 ## Rapport
 
 - [Rapport en français (PDF)](Rapport_FR.pdf)
 
-Auteur : YOUMBI BILLONG Joël, ISSEA (Yaoundé). Projet académique individuel.
+## Auteur
+
+YOUMBI BILLONG Joël, ISSEA (Yaoundé). Projet académique individuel.
